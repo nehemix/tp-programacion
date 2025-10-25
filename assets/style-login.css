@@ -1,0 +1,19 @@
+/* Mobile-first ajustes suaves */
+body {
+  background: #f6f7fb;
+}
+
+/* Mejora el enfoque accesible en inputs y links */
+.form-control:focus {
+  box-shadow: 0 0 0 .2rem rgba(13,110,253,.15);
+}
+
+/* Área del ojito: sin subrayado, foco visible */
+#togglePassword {
+  text-decoration: none;
+  line-height: 1;
+}
+#togglePassword:focus-visible {
+  outline: 2px solid rgba(13,110,253,.6);
+  outline-offset: 2px;
+}
